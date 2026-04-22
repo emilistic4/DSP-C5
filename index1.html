@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+
+
+<!--  -->
+
+<!--  -->
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>School-Harvoxx-Projects</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="shortcut icon" href="assets/img/logo..png" type="image/x-icon" />
+  <link rel="stylesheet" href="assets/lib/fontawesome-free-7.2.0-web/css/all.min.css">
+  <script>
+    console.log("Hello")
+
+    // console.log("hello")
+
+    // const full name = Emmy Tony
+    // const gender=female 
+
+
+    let userData = {
+      firstname: "John",
+      lastname: "mike",
+      age: 11,
+      gender: "m"
+    }
+
+    //key ()
+    // const objkeys = Object.keys(userData)
+    // console.log(objkeys)
+
+    //value ()
+    // const objValue = Object.values(userData)
+    // console.log(objValue)
+
+    //Enteries()
+    // const objEnteries = objEnteries(userData)
+    // console.log(objEnteries)
+
+    //HouseOwnProperty()
+    // const hasProperty = userData.hasOwnProperty('firstname')
+    // console.log(hasProperty)
+
+    //seal ()
+    Object.seal(userData);
+
+    userData.surname = "ADA"
+    console.log(userData)
+
+    // freeze ()
+    Object.freeze(userData);
+    userData.country = "Canada";
+    console.log(userData)
+
+    // assign ()
+    Object.assign(userData)
+    console.log(userData)
+
+
+    // 16 /03 / 2026
+
+    // // array ()
+    // const dataArray = ["Paul", "John", [1, 2, 3["Paul", "Mike"]], 4, { name: "Gift", age: 7 }, null, underlined];
+
+    // push mthd()
+    const dataArray = ["Paul", "Helen", "Gift", "Peace", "Roi", "Nse"];
+    console.log(dataArray)
+
+
+
+    //  push method
+    dataArray.push("Peter")
+    console.log(dataArray)
+
+    // shift method ()
+    dataArray.shift
+
+    // POP method ()
+    dataArray.pop()
+    console.log(dataArray)
+
+    // unshift ()
+    dataArray.unshift("Gloria")
+    console.log(dataArray)
+
+    // indexof ()
+    const position = dataArray.indexOf("Gift")
+    console.log(position)
+
+    // includes ()
+    const hasPeace = dataArray.includes("Peace")
+    console.log(hasPeace)
+
+    // slice (1,2)
+    const sliceData = dataArray.slice()
+
+    // splice ()
+    const spliceData = dataArray.splice(0, 1, "Johnson")
+    console.log(dataArray)
+
+    // filter method ()
+    const filteredData = dataArray.filter((x => x.lenght < 4))
+    console.log(filteredData)
+
+    // map ()
+    const studentsData = [
+      { name: "Mark", age: 4, gender: "M" },
+      { name: "Glory", age: 7, gender: "F" },
+      { name: "Gifften", age: 2, gender: "F" },
+      { name: "Amadi", age: 6, gender: "M" },
+      { name: "Woke", age: 4, gender: "M" },
+    ]
+
+    // map through the data
+    studentsData.map((student => {
+      let name = student.name;
+      let gender = student.gender;
+      let age = student.age;
+
+      console.log('The gender ${name} is ${gender}, and ${name} is ${age} years old')
+    }))
+
+    // using map to generate HTML
+    const colorcARDS = ['red', 'blue', 'green']
+
+
+
+
+
+  </script>
+</head>
+
+<body>
+  <header>
+    <img src="assets/img/logo..png" alt="school.harvoxx logo" />
+    <nav>
+      <li><a href=""><i class="fa-brands fa-facebook"></i> Home</a></li>
+      <li><a href="">DSP-300</a></li>
+      <li><a href="">DSP-100</a></li>
+      <li><a href="">Paid Training</a></li>
+      <li><a href="">Contact Us</a></li>
+    </nav>
+  </header>
+
+  <!-- WHY HARVOXX SCHOOL -->
+  <section class="hero">
+    <div class="content">
+      <button class="btn-up">Empowering the next tech force</button>
+      <h1>Unlock Opportunities with Digital Skills</h1>
+      <p>
+        <b>Cultivating Tommorrow's Tech Innovators:</b> We empower you with
+        the skills you need to forge and nurture the career of your dreams.
+      </p>
+      <button class="btn-down">Explore programmes</button>
+    </div>
+  </section>
+
+  <div class="why">
+    <div class="why-flex">
+      <h1>Why Harvoxx School</h1>
+      <div class="Why flex">
+        <div class="left">
+          <h3>Where Aspirations Takes <span style="color: rgb(45, 55, 142);">Flight</span>
+            <br>
+            Unleash your potentials with our well designed <br>learning <span
+              style="color: rgb(180, 66, 66);">experiences
+            </span>in <span style="color: orange;">Harvoxx school.</span>
+          </h3>
+
+
+          <div class="stats">
+
+            <div class="stats-item">
+              <div class="stats num">2000+</div>
+              <div class="stat-label">Students</div>
+            </div>
+
+            <div class="stats">
+
+              <div class="stats-item">
+                <div class="stats num">15+</div>
+                <div class="stat-label">Instructors</div>
+              </div>
+
+              <div class="stats">
+
+                <div class="stats-item">
+                  <div class="stats num">10+</div>
+                  <div class="stat-label">Packages</div>
+                </div>
+
+                <div class="hero">
+                  <div class="hero-right">
+                    <div class="card">
+                      <img src="assets/img/phy.classes.jpg" alt="physical classes illustration" />
+                      <h3>pysical classes</h3>
+                      <p>Engage in dynamic learning environments with our on-site classes, fostering collaboration and
+                        hands-on experience for an
+                        immersive educational journey.</p>
+                    </div>
+
+                    <div class="card">
+                      <img src="assets/img/hands.on.practical.jpg" alt="Hands on practical illustration" />
+                      <h3>Hands-on practical</h3>
+                      <p>Experience learning through doing. Our hands-on approach ensures practical mastery, empowering
+                        you to confidently apply
+                        skills in real-world scenarios.</p>
+                    </div>
+
+                    <div class="card">
+                      <img src="assets/img/custo,.bootcamp.gif" alt="Custom Bootcamps illustration" />
+                      <h3>Hands-on practical</h3>
+                      <p>Tailor your learning journey with personalized bootcamps, designed to meet your unique goals,
+                        offering flexibility and
+                        targeted skill development for accelerated growth.</p>
+                    </div>
+
+                    <div class="card">
+                      <img src="assets/img/Community.support.jpg" alt="Community support illustration" />
+                      <h3>Hands-on practical</h3>
+                      <p>Join a thriving community of learners. Our support network ensures you're never alone,
+                        fostering collaboration,
+                        mentorship, and shared success within the Harvoxx School family.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- OUR PROGRAM -->
+
+          <div class="Program">
+            <h6 class="title">Our Program</h6>
+            <p class="subtitle">We equip you with tech skills to forge the career of your dreams.</p>
+            <div class="Cards-container">
+            </div>
+
+            <br> <br>
+
+
+
+            <!-- TOOLS WE TRAIN ON -->
+            <section class="tools">
+              <h1>Tools We Train On</h1>
+              <div class="container">
+                <i class="fa-brands fa-html5"></i>
+                <i class="fa-brands fa-square-figma"></i>
+                <i class="fa-brands fa-css3-alt"></i>
+                <i class="fa-brands fa-python"></i>
+              </div>
+            </section>
+
+            <section class="emerge">
+              <h1>Emerging Startups From Our Training</h1>
+
+              <div class="emerging">
+                <img src="assets/img/image.png" alt="">
+                <img src="assets/img/quickpower.e905a59b9da89f36a584.jpeg" alt="">
+                <img src="assets/img/bagify.722591b1db08388e5e9a.jpeg" alt="">
+                <img src="assets/img/build.92c8caa7cd7099b014ad.jpeg" alt="">
+              </div>
+
+              <div class="emerging em">
+                <img src="assets/img/quickpower.e905a59b9da89f36a584.jpeg" alt="">
+                <img src="assets/img/eng-hub.c602281d14a26858742e.jpeg" alt="">
+                <img src="assets/img/farmng.e621bec7fc9271a7f949.png" alt="">
+                <img src="assets/img/eng-hub.c602281d14a26858742e.jpeg" alt="">
+              </div>
+          </div>
+
+
+          </section>
+
+
+
+
+          <!--TESTIMONIALS-->
+          <div class="testimonial">
+            <p class="left-testimonial">Excellence is not just a claim;
+              <br> it's our students showcasing what they've
+              <br> learned and conquered. Dive into their
+              <br> success stories! <br>
+              <span class="b-testimonial">Harvoxx school learners speak for themselves</span>
+            </p>
+
+            <div class="right-test">
+              <p> I had a wonderful time at harvoxx tech hub, ranging from the tutors I had and the great colleagues
+                that
+                were learning also
+                in the product design stack. Its been a wonderful time so far working with my team @ farming.</p>
+              <!--add an image-->
+              <img src="assets/img/Ndukwe.chim.png" alt="student image">
+              <p class=" name">Ndukwu Chimezie <br> <span class="yellow">Product Designer</span></p>
+              <p class="number">(09162844782)</p>
+
+              <div class="circle">
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle active"></i>
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle"></i>
+                <i class="fa-regular fa-circle"></i>
+              </div>
+            </div>
+          </div>
+
+
+          <!--CONTACT US-->
+          <h4 class="con">Contact Us</h4>
+          <div class="contactus">
+            <div class="left-contact">
+              <input type="text" placeholder="Full Name"> <br>
+              <input type="email" placeholder="Email"> <br>
+              <input type="text" placeholder="Message"> <br>
+              <button>Send</button>
+            </div>
+
+            <div class="right-contact">
+              <h5>Address</h5>
+              <p>Elzazi Complex, Opposite Wesham petrol station along
+                <br>gbalajam/Akpajo road, woji ( Odili road, Port-Harcout )
+              </p>
+              <h5>Email Us</h5>
+              <p class="small-p">Hi@harvoxx.com <br>
+                Partners@harvoxx.com <br>
+                School@harvoxx.com</p>
+              <h5>Call Us</h5>
+              <p class="small-p">+2349011684637 <br>
+                +2349065308024 <br>
+                +2349030643105</p>
+            </div>
+          </div>
+
+
+          <footer>
+            <div class="box">
+              <img src="assets/img/logo..png" alt="">
+            </div>
+            <div class="box">
+              <h3>Our Program</h3>
+
+              <ul>
+                <li><i class="fa-regular fa-circle"></i>DSP-300</li>
+                <li><i class="fa-regular fa-circle"></i>DSP-100</li>
+                <li><i class="fa-regular fa-circle"></i>Paid Training</li>
+              </ul>
+
+
+            </div>
+            <div class="box">
+              <h3>Socials</h3>
+              <ul>
+
+                <li><i class="fa-regular fa-circle"></i><i class="fa-brands fa-facebook"></i> Facebook</li>
+                <li><i class="fa-regular fa-circle"></i><i class="fa-brands fa-linkedin"></i> Linkedln</li>
+                <li><i class="fa-regular fa-circle"></i> <i class="fa-brands fa-twitter"></i> Twitter</li>
+              </ul>
+            </div>
+
+            <div class="box">
+              <h3>Companies</h3>
+              <ul>
+                <li><i class="fa-regular fa-circle"></i>Harvoxx (parent) </li>
+                <li><i class="fa-regular fa-circle"></i>Build with HArvoxx</li>
+                <li><i class="fa-regular fa-circle"></i>TechLauncher</li>
+                <li><i class="fa-regular fa-circle"></i>Harvoxx Product School</li>
+                <li><i class="fa-regular fa-circle"></i>Hackify</li>
+                <li><i class="fa-regular fa-circle"></i>Harvoxx School</li>
+              </ul>
+            </div>
+          </footer>
+</body>
+
+</html>

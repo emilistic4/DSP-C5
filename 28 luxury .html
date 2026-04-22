@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convocation Flier</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;500&display=swap"
+        rel="stylesheet">
+
+
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #000;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .flyer {
+            width: 380px;
+            height: 650px;
+            background: linear-gradient(180deg, #000 60%, #111);
+            border-radius: 25px;
+            overflow: hidden;
+            position: relative;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
+        }
+
+        /* GOLD GLOW */
+        .flyer::before {
+            content: "";
+            position: absolute;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 215, 0, 0.2), transparent 60%);
+            top: -50%;
+            left: -50%;
+        }
+
+        /* IMAGE */
+        .image {
+            width: 100%;
+            height: 60%;
+            overflow: hidden;
+        }
+
+        .image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* CONTENT */
+        .content {
+            padding: 20px;
+            color: white;
+            position: relative;
+        }
+
+        /* TITLE */
+        .title {
+            font-family: 'Playfair Display', serif;
+            font-size: 18px;
+            color: gold;
+            letter-spacing: 2px;
+        }
+
+        .name {
+            font-size: 26px;
+            font-weight: 700;
+            margin: 5px 0 10px;
+        }
+
+        /* LINE */
+        .line {
+            width: 60px;
+            height: 3px;
+            background: gold;
+            margin: 10px 0;
+        }
+
+        /* DETAILS */
+        .details {
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .details span {
+            color: gold;
+            font-weight: 500;
+        }
+
+        /* BADGE */
+        .badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: gold;
+            color: black;
+            padding: 6px 12px;
+            font-size: 11px;
+            border-radius: 20px;
+            font-weight: 600;
+        }
+
+        /* FOOTER */
+        .footer {
+            margin-top: 15px;
+            font-size: 11px;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="flyer">
+
+        <div class="badge">CONVOCATION 2026</div>
+
+        <div class="image">
+            <img src="assets/img/Queen Esther.jpeg" alt="Celebrant">
+        </div>
+
+
+        <div class="content">
+            <div class="title">CELEBRATING SUCCESS</div>
+            <div class="name">Esther Friday</div>
+
+            <div class="line"></div>
+
+            <div class="details">
+                <p><span>School:</span> Akwa Ibom State University</p>
+                <p><span>Course:</span> Agricultural Science</p>
+                <p><span>Date:</span> 26th April, 2026</p>
+                <p><span>Venue:</span> Ikot Akpaden</p>
+            </div>
+
+            <div class="footer">
+                A journey of hard work, crowned with success ✨
+            </div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

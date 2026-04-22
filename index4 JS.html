@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .food-button {
+            background-color: black;
+            color: white;
+            padding: 10px 20 px;
+            border: none;
+            margin: 10px;
+            cursor: pointer;
+            font-size: 18px;
+            border-radius: 10;
+        }
+
+        .active {
+            background-color: orange;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- <button class="food-button"> button1</button>
+    <button class="food-button"> button1</button>
+    <button class="food-button"> button1</button>
+    <button class="food-button"> button1</button> -->
+
+    <script>
+        // buttn manup.
+        const buttonArray = [
+            { name: "beans" },
+            { name: "yam" },
+            { name: "rice" },
+            { name: "plantain" },
+        ]
+        const container = document.getElementById("button-container");
+        buttonArray.forEach(food => {
+            //create a button Element
+            let button = document.createElement("button")
+            button.textContent = food.name
+            button.classList.add("food-button")
+            // Append created button to the button container 
+            container.appendChild(button);
+
+            //add event listener 
+            button.addEventListener("click", function () {
+                const allButtons = document.querySelectorAll(".food-button")
+                allButtons.forEach(btn => btn.classList.remove("active"))
+                this.classList.add("active")
+            })
+        })
+
+        // const buttons = document.querySelectorAll(".food-button");
+        // buttons.forEach(button => {
+        //     button.addEventListener("click", () => {
+        //         //remove previous style
+        //         buttons.forEach(btn => btn.classlist.remove("active"));
+        //         button.classlist.add("active");
+        //     })
+        // })
+
+    </script>
+</body>
+
+</html>

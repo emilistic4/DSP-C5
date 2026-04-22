@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script>
+
+        /* 30/03/2026*/
+
+        //loop
+        // # for loop
+        for (let count = 0; count < 5; count++) {
+            console.log(count)
+        }
+        for (let count = 6; count < 15; count++) {
+            console.log(count)
+        }
+
+
+        let fruit = ['apple', 'mango', 'banana', 'orange']
+        for (let x = 0; x < fruit.lenght; x++) {
+            console.log(fruit[x])
+        }
+
+        let student = [
+
+            { name: 'Mike', age: 16, gender: 'male', grade: 'A' },
+            { name: 'Joy', age: 13, gender: 'female', grade: 'B' },
+            { name: 'Peace', age: 15, gender: 'female', grade: 'C' },
+            { name: 'Joshua', age: 11, gender: 'male', grade: 'E' }
+        ]
+
+        // //using the for loop
+        // for (st = 0; st < students.lenght; st++) {
+        //     console.log('${students[st].name} is ${students[st].age} years old, and ${students[st].gender=="male"?"his":"her"}grade is ${students[st].grade}')
+        // }
+
+
+        // // the while loop
+        // letx = 0;
+        // while (x < 5) {
+        //     console.log(x)
+        //     x++
+        // }
+
+
+        //do while loop
+        let y = 0;
+        do {
+            console.log(y)
+            y++
+        } while (y < 5);
+
+
+        //function 
+
+        //function to login a user
+        function loginFunction() {
+            //process the user data and login the user,(login ogi)
+        }
+
+        function add(a, b) {
+            return a + b
+        }
+        console.log(add(13, 7))
+        console.log(add(3, 7))
+
+        //expr
+        const addFn = function (x, y) {
+            return x * y
+        }
+        console.log(addFn(12, 7))
+
+        //arrow fx
+        const multiplyFx = (a, b) => {
+            return a * b
+        }
+
+
+        //IIFE
+        (function () {
+            console.log("IIFE run")
+        })()
+
+        //anonymous fx 
+        setInterval(() => {
+            console.log("interval")
+        }, 2000);
+
+
+        /* 01/04/2026
+        
+
+
+
+    </script>
+
+</head>
+
+<body>
+
+</body>
+
+</html>

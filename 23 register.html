@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+        body form {
+            height: 450px;
+            width: 40%;
+            background-color: skyblue;
+        }
+
+        input {
+            height: 25px;
+            width: 380px;
+            border-radius: 10px;
+            border: none;
+            margin-bottom: 20px;
+        }
+
+        div {
+            text-align: left;
+            margin-left: 80px;
+        }
+
+        select {
+            height: 25px;
+            width: 380px;
+            border-radius: 10px;
+            border: none;
+            margin-bottom: 20px;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            margin-left: 80%;
+            height: 30px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <center>
+        <form action="">
+            <br />
+            <h2>Please Register</h2>
+            <div><label>Full Name</label></div>
+            <input type="text" placeholder="Enter Your Full Name" /><br />
+
+            <div><label>Email</label></div>
+            <input type="email" placeholder="Enter Your Email" required /><br />
+
+            <div><label>Phone Number</label></div>
+            <input type="number" placeholder="Phone Number" /><br />
+
+            <div><label>Gender</label></div>
+            <select name="Gender">
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+            </select>
+
+            <div><label>Password</label></div>
+            <input type="password" placeholder="input password" /><br />
+
+            <button onclick="alert('Done')">Submit</button>
+        </form>
+    </center>
+</body>
+
+</html>
